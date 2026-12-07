@@ -1,5 +1,3 @@
-# kevinandrewwalsh.com
+Source for my personal website.
 
-Source for https://www.kevinandrewwalsh.com/.
-
-One HTML page and its images. There is no build step: the files are served as they are.
+One HTML page and its images. There is no build step, the files are served as they are.
